@@ -1,0 +1,77 @@
+.hero{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.hero img {
+    margin-top: 150px;
+  width: 250px;
+  height: 300px;
+  border-radius: 70%;
+  object-fit: cover;
+  border: 3px solid #c5c2c2;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+  display: block;
+  margin: 0 auto;
+}
+
+.hero h1{
+    padding: 20px;
+    text-align: center;
+    width: 70%;
+    font-size: 50px;
+    font-weight: 600;
+
+}
+
+.hero h1 span{
+background: linear-gradient(135deg, #0f2027, #00c6ff, #0072ff, #8E2DE2, #F27121);
+    /* background: linear-gradient(270deg, orange, purple,red); */
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+}
+.hero p{
+    width: 50%;
+    text-align: center;
+    font-size: 24px;
+    line-height: 40px;
+
+}
+
+.hero-action{
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    font-size: 20px;
+    font-weight: 250;
+    margin-bottom: 50px;
+
+}
+.hero-connect{
+    padding: 20px 40px;
+    border-radius: 50px;
+background: linear-gradient(135deg, #0f2027, #203a43, #2c5364, #1e3c72);
+    cursor: pointer;
+
+}
+.hero-resume{
+     padding: 20px 40px;
+    border-radius: 50px;
+/* background: linear-gradient(135deg, #0f2027, #203a43, #2c5364, #1e3c72); */
+    cursor: pointer;
+    border: 2px solid #FFF;
+
+}
+.hero-connect:hover{
+    border: 2px solid white;
+
+}
+
+.hero-resume:hover{
+    border-color: blue;
+
+}
