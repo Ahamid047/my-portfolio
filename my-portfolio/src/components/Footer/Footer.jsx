@@ -5,10 +5,10 @@ import user_icon from '../../assets/user_icon.svg'
 
 const Footer = () => {
   return (
-    <div className='footer'>
+    <div id='footer' className='footer'>
         <div className="footer-top">
             <div className="footer-top-left">
-                <img src={footer_logo} alt="" />
+                {/* <img src={footer_logo} alt="" /> */}
                 <p>I am a frontend developer from the India with 2+year of experience </p>
             </div>
             <div className="footer-top-right">
